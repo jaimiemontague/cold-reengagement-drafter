@@ -1,0 +1,11 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# OneDrive hidden/placeholder files
+.fuse_hidden*
+
+# Temp
+*.tmp
+*.log
